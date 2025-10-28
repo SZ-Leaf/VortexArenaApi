@@ -1,6 +1,4 @@
-@VortexArena.Api_HostAddress = http://localhost:5160
+# @VortexArena.Api_HostAddress = http://localhost:5160
 
-GET {{VortexArena.Api_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
+# GET {{VortexArena.Api_HostAddress}}/weatherforecast/
+# Accept: application/json
