@@ -1,0 +1,15 @@
+# Build artifacts
+**/bin/
+**/obj/
+
+# Visual Studio / IDE files
+.vs/
+*.user
+*.suo
+.vscode/
+
+# Logs
+*.log
+
+# Local development configuration
+appsettings.Development.json
